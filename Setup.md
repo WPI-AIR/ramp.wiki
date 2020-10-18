@@ -14,5 +14,6 @@ git clone https://github.com/ros-controls/realtime_tools
 cd ..
 catkin_make_isolated
 sudo apt-get install ros-kinetic-controller-manager
+sudo apt-get install ros-kinetic-transmission-interface
 ```
 Note: The git clone downloads the package from the default 
