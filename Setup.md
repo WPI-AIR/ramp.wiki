@@ -10,7 +10,7 @@ git clone https://github.com/ros-planning/moveit_msgs
 git clone https://github.com/wg-perception/object_recognition_msgs
 git clone https://github.com/OctoMap/octomap_msgs
 git clone https://github.com/ros-controls/realtime_tools
-
+git clone https://github.com/turtlebot/turtlebot_simulator
 cd ..
 catkin_make_isolated
 sudo apt-get install ros-kinetic-controller-manager
