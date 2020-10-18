@@ -17,4 +17,4 @@ sudo apt-get install ros-kinetic-controller-manager
 sudo apt-get install ros-kinetic-transmission-interface
 sudo apt-get install ros-kinetic-joint-limits-interface
 ```
-Note: The git clone downloads the package from the default 
+Note: The git clone downloads the package from the default branch. Run `git checkout <kinetic_branch_name>` before `catkin_make_isolated`. 
