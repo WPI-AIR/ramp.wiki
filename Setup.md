@@ -6,6 +6,7 @@ Download Dependency packages:
 cd catkin_ws/src/
 git clone https://github.com/ros-controls/control_toolbox
 git clone https://github.com/ros-simulation/gazebo_ros_pkgs
+git clone https://github.com/ros-planning/moveit_msgs
 
 sudo apt-get install ros-kinetic-controller-manager
 ```
