@@ -15,5 +15,6 @@ cd ..
 catkin_make_isolated
 sudo apt-get install ros-kinetic-controller-manager
 sudo apt-get install ros-kinetic-transmission-interface
+sudo apt-get install ros-kinetic-joint-limits-interface
 ```
 Note: The git clone downloads the package from the default 
