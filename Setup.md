@@ -1,5 +1,5 @@
 ## Keras RL setup
-https://github.com/keras-rl/keras-rl
+Keral-Rl git repository: https://github.com/keras-rl/keras-rl
 ```
 cd keras_rl
 python setup.py install
