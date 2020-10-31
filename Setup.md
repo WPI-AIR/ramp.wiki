@@ -1,3 +1,10 @@
+## Keras RL setup
+```
+cd keras_rl
+python setup.py install
+```
+Now you can import Keras-RL lib via `import rl`
+
 ## Gazebo8 Installation with ROS Kinetic
 Follow instructions here: http://gazebosim.org/tutorials?cat=install&tut=install_ubuntu&ver=8.0  
 
