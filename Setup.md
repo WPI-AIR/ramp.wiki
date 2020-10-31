@@ -1,4 +1,4 @@
-## Gazebo8 Installation
+## Gazebo8 Installation with ROS Kinetic
 Follow instructions here: http://gazebosim.org/tutorials?cat=install&tut=install_ubuntu&ver=8.0  
 
 Download Dependency packages:
