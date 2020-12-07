@@ -1,3 +1,14 @@
+## PedSim Setup
+```
+# delete any previous build
+rm -r catkin_ws/build_isolated
+rm -r catkin_ws/devel_isolated
+cd catkin_ws/src/ramp/pedsim_ros
+git submodule update --init --recursive
+cd ../..
+catkin_make_isolated
+```
+
 ## Keras RL setup
 Keral-Rl git repository: https://github.com/keras-rl/keras-rl
 ```
